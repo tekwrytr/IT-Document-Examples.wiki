@@ -2,6 +2,12 @@
 
 Sample text for page.
 
+**Table Format**
+
+| col1 | col2| col3 |
+--- | --- | ---
+| coltext1 | coltext2| coltext3 |
+
 **Table Example:**
 
 | **Information type** | **Description** |
