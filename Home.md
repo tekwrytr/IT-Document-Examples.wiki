@@ -1,4 +1,4 @@
-# Welcome to the IT-Document-Examples wiki!
+## Welcome to the IT-Document-Examples wiki!
 
 This Repository contains representative examples of the various skills and techniques needed for using GitHub as a documentation platform.
 
